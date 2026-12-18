@@ -6,7 +6,7 @@ def load_samples(path):
     required = {"sample_id", "editorial_brief", "source_text"}
     missing = required - set(df.columns)
     if missing:
-        raise ValueError(f"Missing required columns: {sorted(missingi}")
+        raise ValueError(f"Missing required columns: {sorted(missing)}")
     if df["sample_id"].duplicated().any():
         raise ValueError("sample_id values must be unique")
     return df
