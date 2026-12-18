@@ -1,5 +1,7 @@
 # AI Content Editing and Fact-Checking Workbench
 
+[![CI](https://github.com/trinitysege/ai-content-editing-and-fact-checking-workbench/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/ai-content-editing-and-fact-checking-workbench/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fai-content-editing-and-fact-checking-workbench&branch=main&mainModule=app.py)
+
 An interactive editorial workflow for **AI Content Editors, Content Quality Analysts and Editorial QA Assistants**. It provides a safe first-pass copy-editing helper, a manual editing workspace, readability metrics and factual-claim review prompts.
 
 ## What is included
@@ -41,3 +43,10 @@ Capture the source/edit comparison and claim-review panel. Save genuine screensh
 
 ## CI
 GitHub Actions installs requirements and runs the unit tests on pushes and pull requests.
+
+
+## Deploy the interactive application
+
+Use the **Deploy to Streamlit** badge at the top of this README. Select the `main` branch and `app.py` as the application entry point. Streamlit Community Cloud uses the dependencies in `requirements.txt`.
+
+After deployment, test the full sample workflow in a private browser window before sharing the app URL with employers. The screenshot folder currently contains a note indicating where genuine application captures should be added; no mock screenshots are presented as real captures.
