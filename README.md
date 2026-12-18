@@ -1,5 +1,8 @@
 # AI Content Editing and Fact-Checking Workbench
 
+
+> **Portfolio directory:** [View the complete AI & Data Work Portfolio](https://github.com/trinitysege/python-data-annotation-validation-tool/blob/main/EMPLOYER_PORTFOLIO.md) for all 12 demonstrations, role mapping and live app links.
+
 [![CI](https://github.com/trinitysege/ai-content-editing-and-fact-checking-workbench/actions/workflows/tests.yml/badge.svg)](https://github.com/trinitysege/ai-content-editing-and-fact-checking-workbench/actions/workflows/tests.yml) [![Deploy to Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://share.streamlit.io/deploy?repository=trinitysege%2Fai-content-editing-and-fact-checking-workbench&branch=main&mainModule=app.py)
 
 An interactive editorial workflow for **AI Content Editors, Content Quality Analysts and Editorial QA Assistants**. It provides a safe first-pass copy-editing helper, a manual editing workspace, readability metrics and factual-claim review prompts.
